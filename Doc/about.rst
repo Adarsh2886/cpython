@@ -37,4 +37,4 @@ GitHub repository <https://github.com/python/cpython/graphs/contributors>`__
 for a partial list of contributors.
 
 It is only with the input and contributions of the Python community
-that Python has such wonderful documentation -- Thank You!
+that Python has such wonderful documentation -Thank You!
